@@ -1,0 +1,10 @@
+# Simple Python script to display name and profession
+
+def introduce():
+    name = "Venkateswar"
+    role = "DevOps Engineer"
+    print(f"My name is {name} and I am a {role}.")
+
+# Call the function
+introduce()
+
